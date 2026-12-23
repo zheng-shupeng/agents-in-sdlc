@@ -65,3 +65,9 @@ Before opening or updating a PR, also make the **PR-time consistency pass** docu
 - Don't author against application source paths — the demo app is a single Astro project that lives in `tailspin-toys`, not here.
 - Don't generate summary markdown files at the end of a task.
 - Don't add `mkdocs.yml` or other parallel docs tooling — Astro + Starlight is the site.
+
+## 回复语言
+
+- 当用户使用中文提问时，始终使用简体中文回复（包括解释、计划、总结和提问）。
+- 代码标识符、命令、文件路径、报错原文和第三方库名称保持原样，不要翻译。
+- 仓库内的文档、代码注释和提交信息仍遵循本仓库现有的英文规范，除非用户明确要求使用中文。
